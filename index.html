@@ -542,6 +542,9 @@
             <h1 id="news">🔥 News</h1>
             <div class="news-ticker" id="news-ticker">
             <ul id="news-list">
+              <li><span class="news-date">2026.12</span><span>🎉🎉 We released <a href="https://arxiv.org/abs/2612.01696">PoolBot</a> <a href="https://github.com/Alice-in-oven/PoolBot"><img src="https://badgen.net/github/stars/Alice-in-oven/PoolBot" alt="PoolBot GitHub stars"></a>, a framework that lets a simulated humanoid play a full rack of pool.</span></li>
+              <li><span class="news-date">2026.11</span><span>🎉🎉 We released <a href="https://arxiv.org/abs/2611.33922">iMFPO</a> <a href="https://github.com/AIGeeksGroup/iMFPO"><img src="https://badgen.net/github/stars/AIGeeksGroup/iMFPO" alt="iMFPO GitHub stars"></a>, a method for generating robot actions in one step with mean flow policies.</span></li>
+              <li><span class="news-date">2026.10</span><span>🎉🎉 We released <a href="https://arxiv.org/abs/2610.10453">RFPO</a> <a href="https://github.com/AIGeeksGroup/RFPO"><img src="https://badgen.net/github/stars/AIGeeksGroup/RFPO" alt="RFPO GitHub stars"></a>, a method for running flow policies in a single step on real robots.</span></li>
               <li><span class="news-date">2026.10</span><span>🎉🎉 <a href="https://doi.org/10.1007/s11263-026-03114-5">3D CoCa v2</a> <a href="https://github.com/AIGeeksGroup/3DCoCav2"><img src="https://badgen.net/github/stars/AIGeeksGroup/3DCoCav2" alt="3D CoCa v2 GitHub stars"></a> was accepted to <strong class="venue">IJCV 2026</strong>.</span></li>
               <li><span class="news-date">2026.06</span><span>🎉🎉 <a href="https://doi.org/10.1007/978-3-032-37196-6_19">MobileVLA-R1</a> <a href="https://github.com/AIGeeksGroup/MobileVLA-R1"><img src="https://badgen.net/github/stars/AIGeeksGroup/MobileVLA-R1" alt="MobileVLA-R1 GitHub stars"></a>, <a href="https://doi.org/10.1007/978-3-032-36984-0_14">ConsiSpace</a> <a href="https://github.com/Believeht029/ConsiSpace"><img src="https://badgen.net/github/stars/Believeht029/ConsiSpace" alt="ConsiSpace GitHub stars"></a>, and <a href="https://doi.org/10.1007/978-3-032-37013-6_25">OpenGround</a> <a href="https://github.com/why-102/openground"><img src="https://badgen.net/github/stars/why-102/openground" alt="OpenGround GitHub stars"></a> were accepted to <strong class="venue">ECCV 2026</strong>.</span></li>
               <li><span class="news-date">2026.05</span><span>🎉🎉 Our <a href="https://openreview.net/pdf?id=Q83EEeC6ce">RL Position Paper</a> <a href="https://github.com/AIGeeksGroup/DontAbuseRL"><img src="https://badgen.net/github/stars/AIGeeksGroup/DontAbuseRL" alt="RL Position Paper GitHub stars"></a> was accepted to <strong class="venue">ICML 2026 Position Papers</strong>.</span></li>
@@ -611,6 +614,63 @@
                 <ul class="paper-summary">
                   <li>Proposes <strong>ConsiSpace</strong>, a geometry-consistency-aware framework that compactly organizes implicit visual evidence and explicit geometric cues for reliable video spatial reasoning.</li>
                   <li>Introduces consistency-based self-supervised reinforcement learning to improve cross-view stability, achieving a <strong>12.6-point average improvement</strong> over the strongest baselines across three benchmarks.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="paper-box">
+              <div class="paper-box-image">
+                <div>
+                  <div class="badge badge--preprint">arXiv Preprint</div>
+                  <video muted loop playsinline preload="metadata" tabindex="0" aria-label="PoolBot demonstration video; click to pause or play">
+                    <source src="video/poolbot.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="paper-box-text">
+                <p class="paper-title"><a href="https://arxiv.org/pdf/2612.01696">PoolBot: A Humanoid Robot for Playing Complete Racks of Pool</a></p>
+                <p class="paper-authors">Haotian Meng, <strong><u>Ting Huang</u></strong>, <a href="https://gasaiyu.github.io/">Mingju Gao</a>, <a href="https://ha0tang.github.io/">Hao Tang</a><sup>‡</sup></p>
+                <p class="paper-links"><a href="https://alice-in-oven.github.io/PoolBot/">Project</a><a href="https://arxiv.org/abs/2612.01696">Paper</a><a href="https://github.com/Alice-in-oven/PoolBot">Code</a></p>
+                <ul class="paper-summary">
+                  <li>PoolBot plans each shot and where to stand, then uses reinforcement learning policies to walk into position and strike the cue ball.</li>
+                  <li>In simulation, a Unitree G1 cleared all eight object balls in 79.1% of 512 previously unseen table layouts.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="paper-box">
+              <div class="paper-box-image">
+                <div>
+                  <div class="badge badge--preprint">arXiv Preprint</div>
+                  <video muted loop playsinline preload="metadata" tabindex="0" aria-label="iMFPO demonstration video; click to pause or play">
+                    <source src="video/imfpo.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="paper-box-text">
+                <p class="paper-title"><a href="https://arxiv.org/pdf/2611.33922">iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control</a></p>
+                <p class="paper-authors"><a href="https://github.com/yuyuyu-maker">Lisiyu Pan</a><sup>★</sup>, <strong><u>Ting Huang</u></strong><sup>★</sup>, <a href="https://steve-zeyu-zhang.github.io/">Zeyu Zhang</a><sup>†</sup>, <a href="https://ha0tang.github.io/">Hao Tang</a><sup>‡</sup></p>
+                <p class="paper-links"><a href="https://aigeeksgroup.github.io/iMFPO/">Project</a><a href="https://arxiv.org/abs/2611.33922">Paper</a><a href="https://github.com/AIGeeksGroup/iMFPO">Code</a></p>
+                <ul class="paper-summary">
+                  <li>iMFPO aligns instantaneous and average velocities as the policy learns, so the robot can generate each action in one step.</li>
+                  <li>On Unitree Go2, iMFPO reduced action generation time from 15.57 ms with 64-step RFPO to 0.41 ms.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="paper-box">
+              <div class="paper-box-image">
+                <div>
+                  <div class="badge badge--preprint">arXiv Preprint</div>
+                  <video muted loop playsinline preload="metadata" tabindex="0" aria-label="RFPO demonstration video; click to pause or play">
+                    <source src="video/rfpo.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+              <div class="paper-box-text">
+                <p class="paper-title"><a href="https://arxiv.org/pdf/2610.10453">RFPO: Rectified Flow Policy Optimization for Embodied Control</a></p>
+                <p class="paper-authors"><strong><u>Ting Huang</u></strong><sup>★</sup>, Lisiyu Pan<sup>★</sup>, Haoyu Wang<sup>★</sup>, <a href="https://steve-zeyu-zhang.github.io/">Zeyu Zhang</a><sup>★†</sup>, Siyuan Qian, Yanjun Li, Yandong Guo, Boxin Shi, <a href="https://ha0tang.github.io/">Hao Tang</a><sup>‡</sup></p>
+                <p class="paper-links"><a href="https://aigeeksgroup.github.io/RFPO/">Project</a><a href="https://arxiv.org/abs/2610.10453">Paper</a><a href="https://github.com/AIGeeksGroup/RFPO">Code</a></p>
+                <ul class="paper-summary">
+                  <li>RFPO trains flow policies to control quadruped and humanoid robots with a single Euler step.</li>
+                  <li>On Unitree Go2, one-step inference cuts latency from 4.39 ms to 0.08 ms while retaining 98.5% of the 64-step reward.</li>
                 </ul>
               </div>
             </div>
